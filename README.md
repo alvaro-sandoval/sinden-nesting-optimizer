@@ -21,6 +21,14 @@
 
 ---
 
+<p align="center">
+  <img src="screenshots/principal.png" alt="Anidado de 371 piezas en 4 láminas" width="900" />
+</p>
+
+| Piezas dentro de huecos | Reporte PDF para el taller | Unidades, idioma y tema |
+|---|---|---|
+| <img src="screenshots/huecos.png" alt="Piezas dentro de huecos" /> | <img src="screenshots/reporte-pdf.png" alt="Reporte PDF para el taller" /> | <img src="screenshots/configuracion.png" alt="Unidades, idioma y tema" /> |
+
 ## ¿Por qué existe este programa?
 
 En **SINDEN** nos hemos beneficiado durante muchos años de programas gratuitos y de código abierto. **SINDEN Nesting Optimizer** es nuestra forma de retribuir: un programa de anidado listo para el taller, **gratuito para uso personal y comercial**, sin registros ni límites artificiales. Es el compañero de nuestro [Optimizador de Cortes SINDEN](https://github.com/alvaro-sandoval/sinden-cut-optimizer) (cortes rectos con guillotina).

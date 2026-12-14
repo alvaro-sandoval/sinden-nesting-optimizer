@@ -21,6 +21,14 @@
 
 ---
 
+<p align="center">
+  <img src="screenshots/principal.png" alt="371 parts nested on 4 sheets" width="900" />
+</p>
+
+| Parts inside holes | Workshop PDF report | Units, language and theme |
+|---|---|---|
+| <img src="screenshots/huecos.png" alt="Parts inside holes" /> | <img src="screenshots/reporte-pdf.png" alt="Workshop PDF report" /> | <img src="screenshots/configuracion.png" alt="Units, language and theme" /> |
+
 ## Why this program exists
 
 At **SINDEN** we have benefited for many years from free and open-source software. **SINDEN Nesting Optimizer** is our way of giving back: a shop-ready nesting program, **free for personal and commercial use**, with no sign-up and no artificial limits. It is the companion of our [SINDEN Cut Optimizer](https://github.com/alvaro-sandoval/sinden-cut-optimizer) (straight guillotine cuts).
