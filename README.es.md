@@ -68,6 +68,8 @@ El programa es gratuito y lo seguirá siendo. Si le ahorra material y tiempo, pu
 - **SINDEN Nesting Optimizer** es **software gratuito (freeware)**: puede descargarlo, instalarlo y usarlo sin costo para fines personales o comerciales. No se permite vender el instalador ni distribuirlo como obra propia. Se entrega sin garantía: el usuario debe revisar los resultados antes de cortar.
 - El motor de anidado usa [**PackingSolver**](https://github.com/fontanf/packingsolver) de Florian Fontan (licencia MIT). Todas las licencias de terceros están en [`LICENCIAS_TERCEROS.txt`](LICENCIAS_TERCEROS.txt) y dentro del instalador.
 
+- Desarrollado por SINDEN con la ayuda de los asistentes de inteligencia artificial Claude (Anthropic) y Gemini (Google).
+
 ## 💬 Comentarios y errores
 
 Abra un [Issue](https://github.com/alvaro-sandoval/sinden-nesting-optimizer/issues) en este repositorio. En **Menú → Acerca de** puede consultar la versión; el registro de diagnóstico del programa ayuda a revisar cualquier fallo.
