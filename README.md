@@ -5,16 +5,16 @@
 <h1 align="center">SINDEN Nesting Optimizer</h1>
 
 <p align="center">
-  <strong>Programa gratuito para Windows que acomoda piezas DXF de cualquier forma sobre láminas, para corte CNC láser o plasma.</strong><br />
-  Funciona sin internet · Sin cuentas · Sin suscripciones · 6 idiomas (ES, EN, PT, FR, DE, IT)
+  <strong>Free Windows program that nests DXF parts of any shape onto sheets, for CNC laser or plasma cutting.</strong><br />
+  Works offline · No accounts · No subscriptions · 6 languages (EN, ES, PT, FR, DE, IT)
 </p>
 
 <p align="center">
-  <a href="https://github.com/alvaro-sandoval/sinden-nesting-optimizer/releases/latest"><strong>⬇️ Descargar para Windows</strong></a>
+  <a href="https://github.com/alvaro-sandoval/sinden-nesting-optimizer/releases/latest"><strong>⬇️ Download for Windows</strong></a>
   &nbsp;·&nbsp;
-  <a href="docs/MANUAL.es.md"><strong>📖 Manual de usuario</strong></a>
+  <a href="docs/MANUAL.md"><strong>📖 User manual</strong></a>
   &nbsp;·&nbsp;
-  <a href="README.en.md"><strong>🇺🇸 Read in English</strong></a>
+  <a href="README.es.md"><strong>🇪🇸 Leer en español</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.sinden.com.co"><strong>🌐 www.sinden.com.co</strong></a>
 </p>
@@ -22,52 +22,52 @@
 ---
 
 <p align="center">
-  <img src="screenshots/principal.png" alt="Anidado de 371 piezas en 4 láminas" width="900" />
+  <img src="screenshots/principal.png" alt="371 parts nested on 4 sheets" width="900" />
 </p>
 
-| Piezas dentro de huecos | Reporte PDF para el taller | Unidades, idioma y tema |
+| Parts inside holes | Workshop PDF report | Units, language and theme |
 |---|---|---|
-| <img src="screenshots/huecos.png" alt="Piezas dentro de huecos" /> | <img src="screenshots/reporte-pdf.png" alt="Reporte PDF para el taller" /> | <img src="screenshots/configuracion.png" alt="Unidades, idioma y tema" /> |
+| <img src="screenshots/huecos.png" alt="Parts inside holes" /> | <img src="screenshots/reporte-pdf.png" alt="Workshop PDF report" /> | <img src="screenshots/configuracion.png" alt="Units, language and theme" /> |
 
-## ¿Por qué existe este programa?
+## Why this program exists
 
-En **SINDEN** nos hemos beneficiado durante muchos años de programas gratuitos y de código abierto. **SINDEN Nesting Optimizer** es nuestra forma de retribuir: un programa de anidado listo para el taller, **gratuito para uso personal y comercial**, sin registros ni límites artificiales. Es el compañero de nuestro [Optimizador de Cortes SINDEN](https://github.com/alvaro-sandoval/sinden-cut-optimizer) (cortes rectos con guillotina).
+At **SINDEN** we have benefited for many years from free and open-source software. **SINDEN Nesting Optimizer** is our way of giving back: a shop-ready nesting program, **free for personal and commercial use**, with no sign-up and no artificial limits. It is the companion of our [SINDEN Cut Optimizer](https://github.com/alvaro-sandoval/sinden-cut-optimizer) (straight guillotine cuts).
 
-> **Sobre este repositorio:** aquí se publican el instalador para Windows y la documentación. El código fuente se mantiene privado.
+> **About this repository:** it hosts the Windows installer and the documentation. The source code is private.
 
-## ⬇️ Descarga e instalación (Windows 10 / 11 de 64 bits)
+## ⬇️ Download and install (Windows 10 / 11, 64-bit)
 
-En [**Releases**](https://github.com/alvaro-sandoval/sinden-nesting-optimizer/releases/latest) descargue:
+From [**Releases**](https://github.com/alvaro-sandoval/sinden-nesting-optimizer/releases/latest) download:
 
-| Archivo | Para quién |
+| File | For |
 |---|---|
-| `SINDEN.Nesting.Optimizer_…_x64-setup.exe` | La mayoría de usuarios |
-| `SINDEN.Nesting.Optimizer_…_x64_en-US.msi` | Instalaciones de empresa (MSI) |
+| `SINDEN.Nesting.Optimizer_…_x64-setup.exe` | Most users |
+| `SINDEN.Nesting.Optimizer_…_x64_en-US.msi` | Company (MSI) deployments |
 
-> ⚠️ **Este programa no tiene certificado de Windows** (los certificados comerciales son de pago y el programa es gratuito). Al instalarlo puede aparecer la pantalla azul **«Windows protegió su PC»**: haga clic en **«Más información»** y luego en **«Ejecutar de todas formas»**. Descárguelo solo desde esta página; cada versión publica los códigos **SHA-256** para comprobar que el archivo es el original.
+> ⚠️ **This program has no Windows certificate** (commercial certificates are paid and the program is free). During installation the blue **“Windows protected your PC”** screen may appear: click **“More info”** and then **“Run anyway”**. Download it only from this page; each release lists **SHA-256** codes so you can check the file is the original.
 
-El programa calcula en su computador: no sube sus piezas ni sus proyectos a internet. Solo se conecta cuando usted pulsa «Buscar actualizaciones» o «Donar».
+Calculations run on your computer: your parts and projects are never uploaded. It only connects when you press “Check for updates” or “Donate”.
 
-## ✨ Funciones principales
+## ✨ Main features
 
-- **Piezas DXF de cualquier forma**, con huecos; puede poner piezas pequeñas dentro de los huecos de otras. La cantidad se puede leer del nombre del archivo (por ejemplo `brida_C4.dxf`).
-- **Láminas** de varias medidas, con refilado, separación y márgenes; giros por pieza (incluido giro libre) y espejo.
-- **Corte compartido** (opcional) y **microuniones** para que las piezas no se caigan.
-- **Candados**: conserve las láminas que ya quedaron bien y vuelva a calcular el resto.
-- **Exporta** DXF para la máquina (con círculos y arcos exactos), reporte PDF, listado de piezas, imágenes PNG/SVG y etiquetas con código QR.
-- **Milímetros, centímetros y pulgadas**, tema claro y oscuro, manual dentro del programa (tecla `F1`).
+- **DXF parts of any shape**, with holes; small parts can go inside the holes of others. Quantity can be read from the file name (for example `flange_C4.dxf`).
+- **Sheets** of several sizes, with trim, spacing and margins; per-part rotations (including free rotation) and mirroring.
+- **Common-line cutting** (optional) and **micro-joints** so parts do not drop.
+- **Locks**: keep the sheets that came out well and recalculate the rest.
+- **Export** machine DXF (with exact circles and arcs), PDF report, part list, PNG/SVG images and QR labels.
+- **Millimetres, centimetres and inches**, light and dark theme, built-in manual (`F1`).
 
-> **Antes de cortar en serie:** corte primero una lámina de prueba y verifique medidas, sobre todo si usa corte compartido (el ancho de corte debe coincidir con el de su máquina) o microuniones. Revise siempre el DXF antes de enviarlo a la máquina.
+> **Before a production run:** cut one test sheet first and check the dimensions, especially with common-line cutting (the kerf must match your machine) or micro-joints. Always review the DXF before sending it to the machine.
 
-## ♥ Apoyar el proyecto
+## ♥ Support the project
 
-El programa es gratuito y lo seguirá siendo. Si le ahorra material y tiempo, puede apoyar su desarrollo con una [donación voluntaria por PayPal](https://www.paypal.com/donate/?hosted_button_id=9SQFTA57UALT6). ¡Gracias!
+The program is free and will stay free. If it saves you material and time, you can support it with a [voluntary PayPal donation](https://www.paypal.com/donate/?hosted_button_id=9SQFTA57UALT6). Thank you!
 
-## 📄 Licencia y créditos
+## 📄 License and credits
 
-- **SINDEN Nesting Optimizer** es **software gratuito (freeware)**: puede descargarlo, instalarlo y usarlo sin costo para fines personales o comerciales. No se permite vender el instalador ni distribuirlo como obra propia. Se entrega sin garantía: el usuario debe revisar los resultados antes de cortar.
-- El motor de anidado usa [**PackingSolver**](https://github.com/fontanf/packingsolver) de Florian Fontan (licencia MIT). Todas las licencias de terceros están en [`LICENCIAS_TERCEROS.txt`](LICENCIAS_TERCEROS.txt) y dentro del instalador.
+- **SINDEN Nesting Optimizer** is **freeware**: you may download, install and use it at no cost for personal or commercial purposes. Selling the installer or passing it off as your own work is not allowed. It comes without warranty: you must check the results before cutting.
+- The nesting engine uses [**PackingSolver**](https://github.com/fontanf/packingsolver) by Florian Fontan (MIT license). All third-party licenses are in [`LICENCIAS_TERCEROS.txt`](LICENCIAS_TERCEROS.txt) and inside the installer.
 
-## 💬 Comentarios y errores
+## 💬 Feedback and bugs
 
-Abra un [Issue](https://github.com/alvaro-sandoval/sinden-nesting-optimizer/issues) en este repositorio. En **Menú → Acerca de** puede consultar la versión; el registro de diagnóstico del programa ayuda a revisar cualquier fallo.
+Open an [Issue](https://github.com/alvaro-sandoval/sinden-nesting-optimizer/issues) in this repository. **Menu → About** shows the version; the program's diagnostic log helps review any failure.
