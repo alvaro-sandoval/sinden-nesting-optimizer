@@ -182,6 +182,7 @@ Open the Performance tab to control how aggressively the engine uses your proces
 
 - Processor and cores: shows total logical cores available on your PC and the recommended count, with a slider to choose how many cores the engine may use. If you select all physical cores, a warning suggests lowering by one so Windows stays responsive while calculating. For small jobs, 1 or 2 cores are usually enough.
 - Show layouts while calculating (on by default): instead of the diagram you see each layout the engine finishes, labelled Engine attempt or New best layout, together with the best result so far. It does not change the calculation. The engine may take several seconds between attempts, and with a single core you only see improvements. Use Per row, at the top of that view, to choose how many sheets are shown across (1 to 10); the rest go below, with a scrollbar. The choice is remembered separately for horizontal and vertical sheets.
+- Show Octavio, the mascot, while calculating (on by default): an animated octopus appears at the bottom right and reacts to what the engine reports: a better layout, all parts placed, or some left out. It is just for fun and does not change the calculation. You can also hide it with the × shown when you point at it.
 - Reset button (bottom left): restores all Settings preferences back to factory defaults (mm, Length × Width, 2 decimals, 60 s, 2400 × 1200 mm initial sheet, etc.).
 - Close button (or Esc): closes the window; all changes are saved automatically as you make them.
 
