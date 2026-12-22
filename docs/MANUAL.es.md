@@ -181,7 +181,7 @@ Las preferencias de General se guardan en este computador y no alteran proyectos
 En la pestaña Rendimiento ajustas cuánto procesador puede usar el motor:
 
 - Procesador y núcleos: muestra los núcleos disponibles en tu equipo y el valor recomendado, con un deslizador para elegir cuántos núcleos usa el motor. Si eliges todos los núcleos reales, un aviso recomienda bajar en uno para que Windows siga fluido mientras calcula. En proyectos pequeños suelen bastar 1 o 2 núcleos.
-- Mostrar los acomodos mientras calcula (activada por defecto): en lugar del diagrama se ve cada acomodo que el motor va terminando, marcado como «Intento del motor» o «Nuevo mejor acomodo», con el mejor resultado hasta el momento. No cambia el cálculo. El motor puede tardar varios segundos entre un intento y otro, y con un solo núcleo solo se ven las mejoras.
+- Mostrar los acomodos mientras calcula (activada por defecto): en lugar del diagrama se ve cada acomodo que el motor va terminando, marcado como «Intento del motor» o «Nuevo mejor acomodo», con el mejor resultado hasta el momento. No cambia el cálculo. El motor puede tardar varios segundos entre un intento y otro, y con un solo núcleo solo se ven las mejoras. Con «Por fila», arriba de esa vista, se elige cuántas láminas se muestran a lo ancho (de 1 a 10); las demás quedan debajo, con barra de desplazamiento. La elección se recuerda por separado para láminas acostadas y verticales.
 - Botón Restablecer (abajo a la izquierda): devuelve toda la configuración a los valores de fábrica (mm, Largo × Ancho, 2 decimales, 60 s, lámina inicial 2400 × 1200 mm, etc.).
 - Botón Cerrar (o Esc): cierra la ventana; cada cambio se guarda automáticamente al hacerlo.
 
