@@ -156,7 +156,7 @@ Scegli come possono ruotare i pezzi durante il nesting e per quanto tempo deve c
 - Ogni 90° (consigliata): il miglior equilibrio tra velocità e utilizzo della lamiera nella maggior parte dei lavori.
 - Rotazione libera: consente al motore di provare angoli arbitrari, molto utile per pezzi inclinati, triangolari o curvi. Il motore valuta comunque anche la ricerca a 90° e mantiene automaticamente il risultato migliore.
 - Pulsante «Rimuovi rotazioni individuali»: rimuove le rotazioni individuali affinché tutti i pezzi seguano la modalità generale del progetto.
-- Tempo di calcolo (s): durata massima della ricerca (60 s è un valore consigliato per lavori medi e grandi). Non devi aspettare la fine: premi «Usa questo» sullo schema dal vivo non appena una disposizione ti soddisfa.
+- Tempo di calcolo (s): durata massima della ricerca (60 s è un valore consigliato per lavori medi e grandi). Non devi aspettare la fine: premi «Usa la migliore» (o «Usa questo» se le disposizioni sono nascoste) non appena una disposizione ti soddisfa.
 
 ---
 
@@ -181,6 +181,7 @@ Le preferenze della scheda Generale sono salvate su questo computer e non modifi
 Apri la scheda Prestazioni per controllare quante risorse del processore può utilizzare il motore:
 
 - Processore e core: mostra i core logici disponibili sul PC e il valore consigliato, con un cursore per scegliere quanti core può usare il motore. Se selezioni tutti i core fisici, un avviso suggerisce di ridurne uno per mantenere Windows fluido durante il calcolo. Per lavori piccoli sono di solito sufficienti 1 o 2 core.
+- Mostra le disposizioni durante il calcolo (attivo per impostazione predefinita): al posto dello schema si vede ogni disposizione che il motore completa, indicata come «Tentativo del motore» o «Nuova disposizione migliore», con il miglior risultato finora. Il calcolo non cambia. Tra un tentativo e l'altro possono passare diversi secondi, e con un solo core si vedono solo i miglioramenti.
 - Pulsante Ripristina (in basso a sinistra): riporta tutte le Impostazioni ai valori di fabbrica (mm, Lunghezza × Larghezza, 2 decimali, 60 s, lamiera iniziale 2400 × 1200 mm, ecc.).
 - Pulsante Chiudi (o Esc): chiude la finestra; tutte le modifiche vengono salvate automaticamente man mano che le apporti.
 
@@ -199,13 +200,12 @@ Quando un ordine grande produce più lamiere con esattamente le stesse posizioni
 - No: mostra ogni lamiera fisica separatamente (Lamiera 1, Lamiera 2, Lamiera 3…) anche se la disposizione è identica — utile quando vuoi ispezionare o annotare ciascuna lamiera fisica una per una.
 - Cosa non cambia mai: i totali del Riepilogo, il conteggio delle lamiere usate, le etichette QR e i file DXF fisici esportati contano sempre tutte le lamiere reali. Bloccando con il lucchetto una disposizione raggruppata (×3) si bloccano tutte e 3 le copie di quel gruppo.
 
-### Posizionamento pezzi (Automatico / Lato lungo / Lato corto)
+### Posizionamento pezzi (Lato corto / Lato lungo)
 
 Controlla come vengono compattati i pezzi sulla lamiera con più materiale residuo, senza aumentare il numero totale di lamiere usate. Passando il cursore su ciascun pulsante viene mostrata un'anteprima grafica interattiva:
 
-- Automatico: nessuna preferenza di lato; usa il minor numero di lamiere e mantiene lo sfrido il più compatto possibile.
+- Compatta sul lato corto (predefinito): spinge i pezzi contro un lato corto lasciando il materiale residuo come un unico grande blocco rettangolare all'estremità opposta.
 - Compatta sul lato lungo: spinge i pezzi contro un lato lungo della lamiera lasciando il materiale residuo come una striscia continua lungo il lato lungo opposto.
-- Compatta sul lato corto: spinge i pezzi contro un lato corto lasciando il materiale residuo come un unico grande blocco rettangolare all'estremità opposta.
 
 ### Dimensione minima ritaglio, Rifilatura e Lamiera iniziale
 
@@ -269,7 +269,7 @@ Sopra il disegno della lamiera, la barra degli strumenti e le barre di stato man
 - Dimensione testo, Tavolozza colori, Quote ed Etichette: regolano la leggibilità e mostrano o nascondono le quote esterne — inclusa la terza quota che indica la lunghezza o l'altezza usata dell'ultima lamiera.
 - Esporta… ed Etichette QR…: aprono direttamente le finestre di esportazione (su schermi più stretti, i pulsanti extra si raggruppano automaticamente nel menu «Altri strumenti»). Tieni premuto Ctrl + rotella del mouse per fare zoom, scorri o trascina per spostarti.
 - Barra delle microgiunzioni: fascia informativa sopra il disegno che indica se le microgiunzioni sono attive su tutti i pezzi o solo su alcuni, insieme alla lunghezza attuale del ponticello (mm) e al numero per pezzo.
-- Barra di calcolo dal vivo (Usa questo vs. Annulla): durante il calcolo mostra l'avanzamento e i core CPU in uso. Premi «Usa questo» per fermare in anticipo e mantenere la migliore disposizione trovata finora, oppure premi «Annulla» per interrompere e scartare il calcolo in modo pulito.
+- Barra di calcolo dal vivo: durante il calcolo mostra l'avanzamento e i core CPU in uso. Con «Mostra le disposizioni durante il calcolo» attivo, premi «Usa la migliore» per fermare in anticipo e mantenere la disposizione migliore, anche se sullo schermo c'è un altro tentativo; se è disattivato, il pulsante si chiama «Usa questo». «Annulla» interrompe e scarta il calcolo.
 - Barre di calcolo non aggiornato e pezzi non posizionati: se modifichi un dato di ingresso dopo il calcolo, una barra avvisa che il risultato non è aggiornato e disabilita il lucchetto finché non ricalcoli; se alcuni pezzi non sono entrati, una barra riporta il conteggio esatto.
 
 ### Lettura del pannello Riepilogo (Barra grafica, Totale, Impostazioni, Non posizionati)

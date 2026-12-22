@@ -156,7 +156,7 @@ Define cómo pueden girar las piezas y cuánto tiempo busca el motor:
 - Cada 90° (recomendada): mejor equilibrio entre velocidad y aprovechamiento en la mayoría de trabajos.
 - Libre: permite ángulos arbitrarios, muy útil en piezas inclinadas, triangulares o curvas. El motor también evalúa cada 90° y se queda automáticamente con el mejor resultado.
 - Botón «Quitar giros individuales»: quita los giros individuales para que todas las piezas sigan el modo general.
-- Tiempo de cálculo (s): duración máxima de búsqueda (60 s es un buen valor habitual para trabajos medianos y grandes). No tienes que esperar al final: pulsa «Usar este» en el diagrama en vivo en cuanto veas un acomodo que te sirva.
+- Tiempo de cálculo (s): duración máxima de búsqueda (60 s es un buen valor habitual para trabajos medianos y grandes). No tienes que esperar al final: pulsa «Usar el mejor» (o «Usar este» si no muestras los acomodos) en cuanto veas un acomodo que te sirva.
 
 ---
 
@@ -181,6 +181,7 @@ Las preferencias de General se guardan en este computador y no alteran proyectos
 En la pestaña Rendimiento ajustas cuánto procesador puede usar el motor:
 
 - Procesador y núcleos: muestra los núcleos disponibles en tu equipo y el valor recomendado, con un deslizador para elegir cuántos núcleos usa el motor. Si eliges todos los núcleos reales, un aviso recomienda bajar en uno para que Windows siga fluido mientras calcula. En proyectos pequeños suelen bastar 1 o 2 núcleos.
+- Mostrar los acomodos mientras calcula (activada por defecto): en lugar del diagrama se ve cada acomodo que el motor va terminando, marcado como «Intento del motor» o «Nuevo mejor acomodo», con el mejor resultado hasta el momento. No cambia el cálculo. El motor puede tardar varios segundos entre un intento y otro, y con un solo núcleo solo se ven las mejoras.
 - Botón Restablecer (abajo a la izquierda): devuelve toda la configuración a los valores de fábrica (mm, Largo × Ancho, 2 decimales, 60 s, lámina inicial 2400 × 1200 mm, etc.).
 - Botón Cerrar (o Esc): cierra la ventana; cada cambio se guarda automáticamente al hacerlo.
 
@@ -199,13 +200,12 @@ Cuando un pedido grande genera varias láminas con exactamente las mismas piezas
 - No: muestra cada lámina física por separado (Lámina 1, Lámina 2, Lámina 3…) aunque tengan el mismo diseño—útil si quieres revisar o anotar cada lámina física una por una.
 - Qué no cambia nunca: los totales del Resumen, el conteo de láminas usadas, las etiquetas QR y los archivos DXF físicos siempre cuentan todas las láminas reales. Al fijar con candado una distribución apilada (×3), se fijan las 3 copias de ese grupo.
 
-### Acomodo de piezas (Automático / Lado largo / Lado corto)
+### Acomodo de piezas (Lado corto / Lado largo)
 
 Controla cómo se arrinconan las piezas en la lámina con más sobrante, sin aumentar el número total de láminas usadas. Al pasar el cursor sobre cada botón verás un dibujo interactivo de vista previa:
 
-- Automático: sin preferencia de borde; usa el mínimo de láminas y deja el sobrante lo más compacto posible.
+- Arrinconar contra el lado corto (por defecto): junta las piezas contra un lado corto para dejar el sobrante como un bloque grande rectangular en el extremo opuesto.
 - Arrinconar contra el lado largo: junta las piezas contra un lado largo de la lámina para dejar el sobrante como una franja continua a lo largo del lado opuesto.
-- Arrinconar contra el lado corto: junta las piezas contra un lado corto para dejar el sobrante como un bloque grande rectangular en el extremo opuesto.
 
 ### Dimensión mínima de retazo, Refilado y Lámina inicial
 
@@ -269,7 +269,7 @@ Encima del dibujo, la barra de herramientas y las cintas de estado mantienen vis
 - Tamaño de texto, Paleta de colores, Medidas y Etiquetas: ajustan la legibilidad y muestran u ocultan cotas—incluida la tercera cota del largo o alto usado de la última lámina.
 - Exportar… y Etiquetas QR…: abren las ventanas de exportación directo desde la barra (en pantallas angostas, los botones extra pasan automáticamente al menú «Más»). Mantén Ctrl + rueda para zoom, desplaza o arrastra para moverte.
 - Cinta de microuniones: franja informativa encima del dibujo que indica si las microuniones están activas en todas las piezas o solo en algunas, junto con su largo (mm) y cantidad por pieza.
-- Barra de cálculo en vivo (Usar este vs. Cancelar): durante el cálculo muestra el avance y los núcleos en uso. Pulsa «Usar este» para detener antes y conservar el mejor acomodo encontrado hasta ese momento, o pulsa «Cancelar» para abortar y descartar la búsqueda limpiamente.
+- Barra de cálculo en vivo: durante el cálculo muestra el avance y los núcleos en uso. Con «Mostrar los acomodos mientras calcula» activada, pulsa «Usar el mejor» para detener antes y conservar el mejor acomodo, aunque en pantalla se esté viendo otro intento; si está apagada, el botón se llama «Usar este». «Cancelar» aborta y descarta la búsqueda.
 - Cintas de cálculo desactualizado y piezas sin colocar: si editas cualquier dato tras calcular, una cinta avisa que el resultado quedó desactualizado y deshabilita el candado hasta volver a calcular; si faltaron piezas por caber, otra cinta muestra el conteo exacto.
 
 ### Lectura del panel Resumen (Barra gráfica, Total, Configuración y Sin colocar)

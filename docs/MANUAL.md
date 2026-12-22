@@ -156,7 +156,7 @@ Choose how parts may rotate during nesting and how long the engine should search
 - Every 90° (recommended): best balance of speed and sheet utilization for most jobs.
 - Free rotation: lets the engine try arbitrary angles—useful for slanted, triangular, or curved parts. The engine also runs a 90° search and automatically keeps whichever result is better.
 - Remove individual rotations button: clears individual rotation overrides so every part follows the project default.
-- Calculation time (s): maximum search duration (60 s is recommended for medium and large jobs). You do not have to wait until the end: click Use this on the live diagram whenever a layout looks good enough.
+- Calculation time (s): maximum search duration (60 s is recommended for medium and large jobs). You do not have to wait until the end: click Use best (or Use this one if layouts are hidden) whenever a layout looks good enough.
 
 ---
 
@@ -181,6 +181,7 @@ Preferences in the General tab are stored on this computer and do not alter alre
 Open the Performance tab to control how aggressively the engine uses your processor:
 
 - Processor and cores: shows total logical cores available on your PC and the recommended count, with a slider to choose how many cores the engine may use. If you select all physical cores, a warning suggests lowering by one so Windows stays responsive while calculating. For small jobs, 1 or 2 cores are usually enough.
+- Show layouts while calculating (on by default): instead of the diagram you see each layout the engine finishes, labelled Engine attempt or New best layout, together with the best result so far. It does not change the calculation. The engine may take several seconds between attempts, and with a single core you only see improvements.
 - Reset button (bottom left): restores all Settings preferences back to factory defaults (mm, Length × Width, 2 decimals, 60 s, 2400 × 1200 mm initial sheet, etc.).
 - Close button (or Esc): closes the window; all changes are saved automatically as you make them.
 
@@ -199,13 +200,12 @@ When a large order produces multiple sheets with the exact same part positions, 
 - No: displays every physical sheet separately (Sheet 1, Sheet 2, Sheet 3…) even when their layouts are identical—useful when you want to inspect or annotate each physical sheet individually.
 - What never changes: the Summary totals, total sheet count, QR labels, and exported physical DXF sheets always count all real sheets. Locking a stacked layout (×3) locks all 3 copies of that group.
 
-### Part packing direction (Automatic / Long side / Short side)
+### Part packing direction (Short side / Long side)
 
 Controls how parts are pushed together on the sheet with the most leftover material, without increasing the total number of sheets used. Hovering each button shows an interactive diagram preview:
 
-- Automatic: no fixed edge preference; uses the fewest sheets and keeps the remnant as compact as possible.
+- Pack against short side (default): pushes parts against one short edge so the remaining material stays as one large rectangular block at the opposite end.
 - Pack against long side: pushes parts against one long edge of the sheet so the remaining material stays as one continuous strip along the opposite long edge.
-- Pack against short side: pushes parts against one short edge so the remaining material stays as one large rectangular block at the opposite end.
 
 ### Minimum offcut dimension, Edge trim, and Initial sheet
 
@@ -269,7 +269,7 @@ Above the sheet drawing, the toolbar and status banners keep key controls and wa
 - Text size, Color palette, Dimensions, and Labels: adjust readability and toggle outer measurements—including the third dimension showing the used length or height of the last sheet.
 - Export… and QR labels…: open the export windows directly (on narrower screens, extra buttons automatically group into a visible More menu). Hold Ctrl + mouse wheel to zoom, scroll or drag to pan.
 - Micro-joints banner: an informational strip above the drawing showing whether micro-joints are active on all parts or only some parts, along with the current tab length (mm) and count per part.
-- Live calculation bar (Use this vs. Cancel): while calculating, shows progress and active CPU cores. Click "Use this" to stop early and keep the best layout found so far, or click "Cancel" to abort and discard the run cleanly.
+- Live calculation bar: while calculating, shows progress and active CPU cores. With Show layouts while calculating on, click "Use best" to stop early and keep the best layout, even if another attempt is on screen; with it off, the button reads "Use this one". "Cancel" aborts and discards the run.
 - Outdated calculation and unplaced banners: if you edit any input after calculating, an outdated banner warns you and disables sheet locks until you recalculate; if parts did not fit, a banner reports the exact count.
 
 ### Reading the Summary panel (Visual bar, Total, Settings, Unplaced parts)

@@ -156,7 +156,7 @@ Legen Sie fest, wie Teile beim Schachteln gedreht werden dürfen und wie lange d
 - Alle 90° (empfohlen): bestes Verhältnis aus Geschwindigkeit und Materialausnutzung für die meisten Aufträge.
 - Freie Drehung: erlaubt beliebige Drehwinkel – besonders hilfreich bei schrägen, dreieckigen oder gekrümmten Teilen. Der Rechenkern prüft zusätzlich eine 90°-Suche und übernimmt automatisch das bessere Ergebnis.
 - Schaltfläche „Einzeldrehungen entfernen“: hebt individuelle Drehungsausnahmen auf, sodass alle Teile wieder der Projektvorgabe folgen.
-- Rechenzeit (s): maximale Suchdauer (60 s sind für mittlere und große Aufträge empfehlenswert). Sie müssen nicht bis zum Ende warten: Klicken Sie im Live-Plan auf „Dieses übernehmen“, sobald eine Belegung überzeugt.
+- Rechenzeit (s): maximale Suchdauer (60 s sind für mittlere und große Aufträge empfehlenswert). Sie müssen nicht bis zum Ende warten: Klicken Sie auf „Beste verwenden“ (oder „Dieses übernehmen“, wenn die Anordnungen ausgeblendet sind), sobald eine Belegung überzeugt.
 
 ---
 
@@ -181,6 +181,7 @@ Einstellungen auf der Registerkarte „Allgemein“ werden auf diesem Computer g
 Auf der Registerkarte „Leistung“ steuern Sie, wie stark der Rechenkern Ihren Prozessor auslasten darf:
 
 - Prozessor und Kerne: zeigt die verfügbaren logischen Kerne Ihres PCs sowie die empfohlene Anzahl und bietet einen Schieberegler für die nutzbaren Kerne. Werden alle physischen Kerne gewählt, empfiehlt ein Hinweis, einen Kern freizulassen, damit Windows während der Berechnung flüssig bleibt. Für kleine Aufträge reichen meist 1 oder 2 Kerne.
+- Anordnungen während der Berechnung anzeigen (standardmäßig an): Statt des Plans sehen Sie jede Anordnung, die die Engine fertigstellt, als „Versuch der Engine“ oder „Neue beste Anordnung“ gekennzeichnet, mit dem bisher besten Ergebnis. Die Berechnung bleibt unverändert. Zwischen zwei Versuchen können mehrere Sekunden vergehen, und mit nur einem Kern sieht man nur die Verbesserungen.
 - Schaltfläche „Zurücksetzen“ (unten links): setzt alle Einstellungen auf die Werksvorgaben zurück (mm, Länge × Breite, 2 Nachkommastellen, 60 s, Standardtafel 2400 × 1200 mm usw.).
 - Schaltfläche „Schließen“ (oder Esc): schließt das Fenster; alle Änderungen werden automatisch sofort gespeichert.
 
@@ -199,13 +200,12 @@ Entstehen bei einem großen Auftrag mehrere Tafeln mit exakt identischen Teilepo
 - Nein: zeigt jede physische Tafel einzeln an (Tafel 1, Tafel 2, Tafel 3…), auch bei identischer Belegung – hilfreich, wenn Sie jede physische Tafel separat prüfen oder beschriften möchten.
 - Was sich niemals ändert: Gesamtwerte in der Zusammenfassung, Gesamtanzahl der Tafeln, QR-Etiketten und exportierte physische DXF-Tafeln zählen immer alle realen Tafeln. Das Sperren einer gebündelten Belegung (×3) sperrt alle 3 Kopien dieser Gruppe.
 
-### Teileanordnung (Automatisch / Längsseite / Schmalseite)
+### Teileanordnung (Schmalseite / Längsseite)
 
 Steuert, wie Teile auf der Tafel mit dem größten Rest zusammengeschoben werden, ohne die Gesamtzahl der verwendeten Tafeln zu erhöhen. Beim Überfahren der Schaltflächen erscheint eine interaktive Skizze:
 
-- Automatisch: keine feste Randvorgabe; benötigt möglichst wenige Tafeln und hält das Reststück möglichst kompakt.
+- An der Schmalseite bündeln (Standard): schiebt die Teile an eine Schmalseite der Tafel, sodass das Reststück als großer rechteckiger Block am gegenüberliegenden Ende verbleibt.
 - An der Längsseite bündeln: schiebt die Teile an eine Längsseite der Tafel, sodass das Reststück als durchgehender Streifen entlang der gegenüberliegenden Längsseite verbleibt.
-- An der Schmalseite bündeln: schiebt die Teile an eine Schmalseite der Tafel, sodass das Reststück als großer rechteckiger Block am gegenüberliegenden Ende verbleibt.
 
 ### Mindestmaß für Reststücke, Randbesäumung und Standardtafel
 
@@ -269,7 +269,7 @@ Wenn Sie im geschachtelten Tafelplan auf Elemente zeigen oder klicken, erhalten 
 - Textgröße, Farbpalette, Bemaßungen und Bezeichnungen: passen die Lesbarkeit an und blenden Außenmaße ein oder aus – einschließlich der dritten Bemaßung für die genutzte Länge oder Höhe der letzten Tafel.
 - Exportieren… und QR-Etiketten…: öffnen die Exportfenster direkt aus der Leiste (auf schmaleren Bildschirmen wandern zusätzliche Schaltflächen automatisch in ein sichtbares Menü „Mehr“). Halten Sie Ctrl + Mausrad zum Zoomen gedrückt, und scrollen oder ziehen Sie zum Verschieben.
 - Mikrostege-Leiste: ein Hinweisstreifen über der Zeichnung, der anzeigt, ob Mikrostege für alle oder nur für einige Teile aktiv sind, zusammen mit der aktuellen Steglänge (mm) und Anzahl pro Teil.
-- Live-Berechnungsleiste („Dieses übernehmen“ vs. „Abbrechen“): zeigt während der Berechnung den Fortschritt und die aktiven Prozessorkerne an. Klicken Sie auf „Dieses übernehmen“, um vorzeitig zu stoppen und die bisher beste Belegung zu behalten, oder auf „Abbrechen“, um den Durchlauf sauber abzubrechen und zu verwerfen.
+- Live-Berechnungsleiste: zeigt während der Berechnung den Fortschritt und die aktiven Prozessorkerne an. Ist „Anordnungen während der Berechnung anzeigen“ aktiviert, beenden Sie mit „Beste verwenden“ vorzeitig und behalten die beste Anordnung, auch wenn gerade ein anderer Versuch zu sehen ist; sonst heißt die Schaltfläche „Dieses übernehmen“. „Abbrechen“ bricht ab und verwirft den Durchlauf.
 - Hinweise zu veralteter Berechnung und nicht platzierten Teilen: Wenn Sie nach der Berechnung eine Eingabe ändern, warnt eine Statusleiste vor einem veralteten Ergebnis und deaktiviert Tafelsperren bis zur Neuberechnung; konnten Teile nicht platziert werden, meldet eine weitere Leiste die genaue Anzahl.
 
 ### Zusammenfassung lesen (Grafischer Balken, Gesamt, Einstellungen, Nicht platziert)

@@ -156,7 +156,7 @@ Choisissez comment les pièces peuvent pivoter pendant l'imbrication et combien 
 - Tous les 90° (recommandé) : meilleur compromis entre vitesse et taux d'utilisation pour la plupart des travaux.
 - Rotation libre : autorise le moteur à tester des angles quelconques — très utile pour les pièces inclinées, triangulaires ou courbes. Le moteur teste aussi une recherche tous les 90° et conserve automatiquement le meilleur résultat.
 - Bouton « Retirer les rotations individuelles » : efface les réglages individuels de rotation afin que toutes les pièces suivent le mode général.
-- Temps de calcul (s) : durée maximale de recherche (60 s est recommandé pour les travaux moyens et grands). Vous n'êtes pas obligé d'attendre la fin : cliquez sur « Utiliser celui-ci » sur le plan en direct dès qu'une disposition vous convient.
+- Temps de calcul (s) : durée maximale de recherche (60 s est recommandé pour les travaux moyens et grands). Vous n'êtes pas obligé d'attendre la fin : cliquez sur « Garder la meilleure » (ou « Utiliser celui-ci » si les dispositions sont masquées) dès qu'une disposition vous convient.
 
 ---
 
@@ -181,6 +181,7 @@ Les préférences de l'onglet Général sont enregistrées sur cet ordinateur et
 Ouvrez l'onglet Performances pour contrôler l'intensité avec laquelle le moteur sollicite votre processeur :
 
 - Processeur et cœurs : affiche le nombre total de cœurs logiques disponibles sur votre PC et la valeur recommandée, avec un curseur pour choisir combien de cœurs le moteur peut utiliser. Si vous sélectionnez tous les cœurs physiques, un avertissement conseille d'en retirer un afin que Windows reste fluide pendant le calcul. Pour les petits travaux, 1 ou 2 cœurs suffisent généralement.
+- Afficher les dispositions pendant le calcul (activé par défaut) : à la place du plan, on voit chaque disposition que le moteur termine, marquée « Essai du moteur » ou « Nouvelle meilleure disposition », avec le meilleur résultat obtenu jusque-là. Le calcul n'est pas modifié. Le moteur peut mettre plusieurs secondes entre deux essais, et avec un seul cœur on ne voit que les améliorations.
 - Bouton Réinitialiser (en bas à gauche) : rétablit toutes les préférences aux valeurs d'usine (mm, Longueur × Largeur, 2 décimales, 60 s, tôle initiale 2400 × 1200 mm, etc.).
 - Bouton Fermer (ou Esc) : ferme la fenêtre ; chaque modification est enregistrée automatiquement dès que vous la faites.
 
@@ -199,13 +200,12 @@ Lorsqu'une grande commande produit plusieurs tôles ayant exactement les mêmes 
 - Non : affiche chaque tôle physique séparément (Tôle 1, Tôle 2, Tôle 3…) même lorsque leurs plans sont identiques — utile pour inspecter ou annoter chaque tôle physique une par une.
 - Ce qui ne change jamais : les totaux du Résumé, le nombre total de tôles, les étiquettes QR et les fichiers DXF physiques exportés comptent toujours toutes les tôles réelles. Verrouiller un plan groupé (×3) verrouille les 3 exemplaires de ce groupe.
 
-### Disposition des pièces (Automatique / Grand côté / Petit côté)
+### Disposition des pièces (Petit côté / Grand côté)
 
 Contrôle la façon dont les pièces sont regroupées sur la tôle comportant le plus de matière restante, sans augmenter le nombre total de tôles utilisées. Le survol de chaque bouton affiche un schéma d'aperçu interactif :
 
-- Automatique : aucune préférence de bord ; utilise le minimum de tôles et garde la chute aussi compacte que possible.
+- Regrouper contre le petit côté (par défaut) : pousse les pièces contre un petit côté afin que la matière restante forme un grand bloc rectangulaire à l'extrémité opposée.
 - Regrouper contre le grand côté : pousse les pièces contre un grand côté de la tôle afin que la matière restante forme une bande continue le long du grand côté opposé.
-- Regrouper contre le petit côté : pousse les pièces contre un petit côté afin que la matière restante forme un grand bloc rectangulaire à l'extrémité opposée.
 
 ### Dimension minimale de chute, Délignage et Tôle initiale
 
@@ -269,7 +269,7 @@ Au-dessus du dessin de la tôle, la barre d'outils et les bandeaux d'état garde
 - Taille du texte, Palette de couleurs, Cotes et Étiquettes : ajustent la lisibilité et affichent ou masquent les cotes extérieures — y compris la troisième cote indiquant la longueur ou la hauteur utilisée de la dernière tôle.
 - Exporter… et Étiquettes QR… : ouvrent directement les fenêtres d'export (sur les écrans plus étroits, les boutons supplémentaires se regroupent automatiquement dans un menu « Plus » visible). Maintenez Ctrl + molette de la souris pour zoomer, faites défiler ou glissez pour vous déplacer.
 - Bandeau des micro-attaches : bande d'information au-dessus du dessin indiquant si les micro-attaches sont actives sur toutes les pièces ou seulement sur certaines, ainsi que la longueur du pont (mm) et le nombre par pièce.
-- Barre de calcul en direct (Utiliser celui-ci / Annuler) : pendant le calcul, affiche l'avancement et les cœurs CPU actifs. Cliquez sur « Utiliser celui-ci » pour arrêter plus tôt et conserver le meilleur plan trouvé jusqu'ici, ou sur « Annuler » pour interrompre et écarter proprement le calcul.
+- Barre de calcul en direct : pendant le calcul, affiche l'avancement et les cœurs CPU actifs. Si « Afficher les dispositions pendant le calcul » est activé, cliquez sur « Garder la meilleure » pour arrêter plus tôt et conserver la meilleure disposition, même si un autre essai est à l'écran ; sinon, le bouton s'appelle « Utiliser celui-ci ». « Annuler » interrompt et écarte le calcul.
 - Bandeaux de calcul obsolète et de pièces non placées : si vous modifiez une donnée après le calcul, un bandeau vous avertit que le résultat est obsolète et désactive le verrouillage des tôles jusqu'au prochain calcul ; si des pièces n'ont pas trouvé place, un bandeau indique leur nombre exact.
 
 ### Lire le panneau Résumé (Barre graphique, Total, Paramètres, Pièces non placées)

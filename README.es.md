@@ -45,8 +45,8 @@ En [**Releases**](https://github.com/alvaro-sandoval/sinden-nesting-optimizer/re
 
 | Archivo | Para quién | Tamaño |
 |---|---|---:|
-| `SINDEN.Nesting.Optimizer_…_x64-setup.exe` | La mayoría de usuarios | ~36 MB |
-| `SINDEN.Nesting.Optimizer_…_x64_en-US.msi` | Instalaciones de empresa (MSI) | ~36 MB |
+| `SINDEN.Nesting.Optimizer_…_x64-setup.exe` | La mayoría de usuarios | ~37 MB |
+| `SINDEN.Nesting.Optimizer_…_x64_en-US.msi` | Instalaciones de empresa (MSI) | ~37 MB |
 
 **Requisitos:** Windows 10 u 11 de 64 bits. No necesita internet para trabajar.
 

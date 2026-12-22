@@ -156,7 +156,7 @@ Escolha como as peças podem girar durante o nesting e por quanto tempo o motor 
 - A cada 90° (recomendado): melhor equilíbrio entre velocidade e aproveitamento da chapa para a maioria dos trabalhos.
 - Rotação livre: permite que o motor teste ângulos arbitrários — útil para peças inclinadas, triangulares ou curvas. O motor também executa uma busca a cada 90° e mantém automaticamente o melhor resultado.
 - Botão "Remover rotações individuais": limpa as rotações individuais para que todas as peças sigam o padrão do projeto.
-- Tempo de cálculo (s): duração máxima da busca (60 s é recomendado para trabalhos médios e grandes). Você não precisa esperar até o fim: clique em "Usar este" no diagrama ao vivo assim que uma distribuição atender às suas necessidades.
+- Tempo de cálculo (s): duração máxima da busca (60 s é recomendado para trabalhos médios e grandes). Você não precisa esperar até o fim: clique em "Usar o melhor" (ou "Usar este" se os arranjos estiverem ocultos) assim que uma distribuição atender às suas necessidades.
 
 ---
 
@@ -181,6 +181,7 @@ As preferências da aba Geral ficam salvas neste computador e não alteram proje
 Abra a aba Desempenho para controlar com que intensidade o motor utiliza o seu processador:
 
 - Processador e núcleos: mostra o total de núcleos lógicos disponíveis no PC e o valor recomendado, com um controle deslizante para escolher quantos núcleos o motor pode usar. Se você selecionar todos os núcleos físicos, um aviso sugere reduzir em um para manter o Windows responsivo durante o cálculo. Para trabalhos pequenos, 1 ou 2 núcleos costumam bastar.
+- Mostrar os arranjos durante o cálculo (ativado por padrão): no lugar do diagrama aparece cada arranjo que o motor conclui, marcado como "Tentativa do motor" ou "Novo melhor arranjo", com o melhor resultado até o momento. Não altera o cálculo. O motor pode levar vários segundos entre uma tentativa e outra, e com um só núcleo veem-se apenas as melhorias.
 - Botão Redefinir (canto inferior esquerdo): restaura todas as preferências de Configurações para os padrões de fábrica (mm, Comprimento × Largura, 2 casas decimais, 60 s, chapa inicial 2400 × 1200 mm, etc.).
 - Botão Fechar (ou Esc): fecha a janela; todas as alterações são salvas automaticamente à medida que você as faz.
 
@@ -199,13 +200,12 @@ Quando um pedido grande gera várias chapas com exatamente as mesmas posições,
 - Não: exibe cada chapa física separadamente (Chapa 1, Chapa 2, Chapa 3…), mesmo quando suas distribuições são idênticas — útil quando você deseja inspecionar ou anotar cada chapa física individualmente.
 - O que nunca muda: os totais do Resumo, a contagem total de chapas, as etiquetas QR e os arquivos DXF físicos exportados sempre contabilizam todas as chapas reais. Travar uma distribuição agrupada (×3) trava todas as 3 cópias daquele grupo.
 
-### Posicionamento das peças (Automático / Lado comprido / Lado curto)
+### Posicionamento das peças (Lado curto / Lado comprido)
 
 Controla como as peças são agrupadas na chapa com mais sobra de material, sem aumentar o número total de chapas utilizadas. Passar o cursor sobre cada botão exibe uma pré-visualização interativa do esquema:
 
-- Automático: sem preferência fixa de borda; usa o menor número de chapas e mantém o retalho o mais compacto possível.
+- Encostar no lado curto (padrão): empurra as peças contra um lado curto para que o material restante forme um grande bloco retangular na extremidade oposta.
 - Encostar no lado comprido: empurra as peças contra um lado comprido da chapa para que o material restante forme uma faixa contínua ao longo do lado comprido oposto.
-- Encostar no lado curto: empurra as peças contra um lado curto para que o material restante forme um grande bloco retangular na extremidade oposta.
 
 ### Dimensão mínima de retalho, Refilo e Chapa inicial
 
@@ -269,7 +269,7 @@ Acima do desenho da chapa, a barra de ferramentas e as faixas de status mantêm 
 - Tamanho do texto, Paleta de cores, Medidas e Etiquetas: ajustam a legibilidade e ativam/desativam cotas externas — incluindo a terceira cota que mostra o comprimento ou a altura usados na última chapa.
 - Exportar… e Etiquetas QR…: abrem as janelas de exportação diretamente pela barra (em telas mais estreitas, botões extras passam automaticamente para um menu "Mais" visível). Segure Ctrl + roda do mouse para dar zoom, role ou arraste para mover.
 - Faixa de microjunções: barra informativa acima do desenho que indica se as microjunções estão ativas em todas as peças ou apenas em algumas, junto com o comprimento atual do trecho (mm) e a quantidade por peça.
-- Barra de cálculo ao vivo (Usar este vs. Cancelar): durante o cálculo, mostra o andamento e os núcleos de CPU em uso. Clique em "Usar este" para interromper antes e manter a melhor distribuição encontrada até o momento, ou clique em "Cancelar" para abortar e descartar a busca com segurança.
+- Barra de cálculo ao vivo: durante o cálculo, mostra o andamento e os núcleos de CPU em uso. Com "Mostrar os arranjos durante o cálculo" ativado, clique em "Usar o melhor" para interromper antes e manter o melhor arranjo, mesmo que outra tentativa esteja na tela; desativado, o botão se chama "Usar este". "Cancelar" aborta e descarta a busca.
 - Faixas de cálculo desatualizado e peças não posicionadas: se você editar qualquer dado após o cálculo, uma faixa avisa que o resultado ficou desatualizado e desabilita os cadeados até recalcular; se alguma peça não couber, outra faixa informa a quantidade exata.
 
 ### Leitura do painel Resumo (Barra visual, Total, Configurações e Peças não posicionadas)
